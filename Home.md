@@ -1,6 +1,6 @@
-## Welcome to the GamePortalReact wiki!
-#### Diagrams showing various [UI Components](https://github.com/yoav-zibin/GamePortalReact/wiki/UI).
-#### Various Components
+# Welcome to GamePortal wiki!
+# Diagrams showing various [UI Components](https://github.com/yoav-zibin/GamePortalReact/wiki/UI).
+#### Components documentation:
 * /src
     * [index.js](https://github.com/yoav-zibin/GamePortalReact/wiki/index.js)
     * [App.js](https://github.com/yoav-zibin/GamePortalReact/wiki/App.js)
