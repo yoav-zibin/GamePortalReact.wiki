@@ -1,1 +1,6 @@
 ## PlayArena.js
+![](https://github.com/yoav-zibin/GamePortalReact/blob/wiki-res/images/screen-3.png)
+- It is parent of [Board](https://github.com/yoav-zibin/GamePortalReact/wiki/Board.js) component. 
+- It reads the spec, and stores all information about game board such as image url, height etc in an object. It also stores all information about the pieces such as x, y coordinates, image urls, piece types in an array. It then passes all this information to the **Board** component.
+- It is very important that on initial render we pass complete information regarding pieces and board images to **Board** component. For more details check documentation of [Board](https://github.com/yoav-zibin/GamePortalReact/wiki/Board.js) component. Thus we first fetch data from firebase to generate array which contains information about all the pieces. Once we have all this information about pieces and game board then only we render the **Board** component.
+- We have moved all the logic for cards such as shuffling card Deck, display card visibility information to this component. The reason is that because the **Board** component is rendered just once and all the manipulations are handled in javascript. But this component can be rendered as many times as we want, thus we found this component to be best place to add logic to display card visibility information.
