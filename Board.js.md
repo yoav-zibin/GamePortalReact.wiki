@@ -12,5 +12,5 @@
     - card
     - cardsDeck
 - Logic for following card types will be implemented in future updates:
-    - piecesdeck
+    - piecesDeck
     - drawable
