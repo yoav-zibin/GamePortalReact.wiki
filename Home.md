@@ -4,6 +4,7 @@
 * /src
     * [index.js](https://github.com/yoav-zibin/GamePortalReact/wiki/index.js)
     * [App.js](https://github.com/yoav-zibin/GamePortalReact/wiki/App.js)
+    * [firebase.js](https://github.com/yoav-zibin/GamePortalReact/wiki/firebase.js)
     * [pokemon.js](https://github.com/yoav-zibin/GamePortalReact/wiki/pokemon.js)
     * /components
         * [Board.js](https://github.com/yoav-zibin/GamePortalReact/wiki/Board.js)
